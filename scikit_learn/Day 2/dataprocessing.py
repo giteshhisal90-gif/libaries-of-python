@@ -14,6 +14,7 @@ df_labal['Passed_Encoded'] = le.fit_transform(df_labal['passed'])
 print("\nLabel Encoded Data")
 print(df_labal[['name','gender','Gender_Encoded','passed','Passed_Encoded']])
 
+# one hot encoding
 df_encoded = pd.get_dummies(df_labal,columns=['city'])
 
 print("\n\n\n one-hot encoded deta (city)\n")
